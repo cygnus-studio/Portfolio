@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+/* ========================================
+   Cygnus Studio — Clean White Theme Design System
+   ======================================== */
+
+@theme {
+  /* Color Palette - Premium Light Studio */
+  --color-bg-base: #FAFAFA;
+  --color-bg-surface: #FFFFFF;
+  --color-bg-card: #FFFFFF;
+  --color-border-subtle: rgba(0, 0, 0, 0.06);
+  --color-border-active: #4F46E5;
+  --color-text-main: #0F172A;
+  --color-text-muted: #64748B;
+  --color-indigo: #4F46E5;
+  --color-indigo-light: #6366F1;
+  --color-rose: #F43F5E;
+  
+  /* Font families */
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}
+
+/* ========================================
+   Base & Resets
+   ======================================= */
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg-base);
+  color: var(--color-text-main);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Dotted grid background pattern */
+.grid-bg {
+  background-image: radial-gradient(rgba(0, 0, 0, 0.05) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Elegant structural lines */
+.border-grid {
+  border: 1px solid var(--color-border-subtle);
+}
+
+/* Modern minimalist shadows */
+.shadow-premium {
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.02), 
+              0 4px 12px 0 rgba(0, 0, 0, 0.03), 
+              0 12px 24px -4px rgba(0, 0, 0, 0.04);
+}
+
+.shadow-premium-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.shadow-premium-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.02), 
+              0 12px 24px 0 rgba(0, 0, 0, 0.05), 
+              0 24px 48px -8px rgba(99, 102, 241, 0.08);
+  border-color: rgba(99, 102, 241, 0.3);
+}
+
+/* Focus Visible */
+*:focus-visible {
+  outline: 2px solid var(--color-indigo);
+  outline-offset: 4px;
+}
+
+/* Selection */
+::selection {
+  background-color: var(--color-indigo);
+  color: var(--color-bg-surface);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg-base);
+}
+::-webkit-scrollbar-thumb {
+  background: #E2E8F0;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #CBD5E1;
+}
+
+/* Clean Gradient Text */
+.text-gradient {
+  background: linear-gradient(135deg, var(--color-indigo), var(--color-rose));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
